@@ -52,10 +52,10 @@ Every URL appears in exactly one section. Do not repeat a company site in Media,
 do not link a company name in the intro, do not repeat a project in Focus.
 
 **Product repository** — follow the template order: header (icon, title,
-positioning, primary download, metadata) → benefits → real screenshot(s) →
-features → hotkeys → install → first launch / Gatekeeper → privacy → known
-limits → feedback → developer note. **Release notes** — one-line outcome, short
-grouped bullets, install/requirements, link to the README. Facts first.
+positioning, download, metadata) → benefits → real screenshots → features →
+hotkeys → install → first launch / Gatekeeper → privacy → known limits →
+feedback → developer. **Release notes** — one-line outcome, grouped bullets,
+install/requirements, link to the README. Facts first.
 
 ## 4. Typography
 
@@ -128,10 +128,9 @@ No G2 shape below 20 px tall.
 4 px base: `4 8 12 16 24 32 48 64`. In Markdown, rhythm comes from blank lines,
 short paragraphs and `<br>` inside mastheads; HTML tables are for parallel data
 only (company plates, project rows). Center the masthead and the two company
-plates; keep all prose left-aligned. Use `width`/`height` attributes on images
-and keep the composition readable at 375 px: nothing may scroll horizontally,
-tables must not clip, link lines wrap cleanly. Prefer fewer, stronger blocks to
-a long stack of lists.
+plates; keep all prose left-aligned. Set `width`/`height` on images and keep the layout readable at 375 px: no
+horizontal scroll, no clipped tables, links wrap cleanly. Prefer fewer,
+stronger blocks to a long stack of lists.
 
 ## 8. Iconography and imagery
 
@@ -163,8 +162,8 @@ never touch the tag, binaries, version or source.
 
 ## 11. Light, dark and accessibility
 
-Every page is checked in light and dark before publishing. Native Markdown
-adapts by itself; images must be theme-neutral or switch with
+Check every page in light and dark before publishing. Native Markdown adapts by
+itself; images are theme-neutral or switch with
 `<picture><source media="(prefers-color-scheme: dark)" srcset="…dark.svg">`.
 WCAG 2.2 AA: 4.5:1 body text, 3:1 large text and graphics; every informative
 image has alt text, decorative images use `alt=""`; never encode meaning by
