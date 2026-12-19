@@ -125,12 +125,13 @@ No G2 shape below 20 px tall.
 
 ## 7. Spacing and layout
 
-4 px base: `4 8 12 16 24 32 48 64`. In Markdown, rhythm comes from blank lines,
-short paragraphs and `<br>` inside mastheads; HTML tables are for parallel data
-only (company plates, project rows). Center the masthead and the two company
-plates; keep all prose left-aligned. Set `width`/`height` on images and keep the layout readable at 375 px: no
-horizontal scroll, no clipped tables, links wrap cleanly. Prefer fewer,
-stronger blocks to a long stack of lists.
+4 px base: `4 8 12 16 24 32 48 64`. Rhythm comes from blank lines, short
+paragraphs and `<br>` inside mastheads; HTML tables only for parallel data
+(company plates, project rows). Center the masthead (profile and product) and
+the company plates; keep prose left-aligned. Center the product masthead so the
+267 px button stays full size at 375 px; never shrink it inside a table. Set
+`width`/`height` on images; at 375 px nothing may scroll horizontally, clip or
+crowd. Prefer fewer, stronger blocks to a long stack of lists.
 
 ## 8. Iconography and imagery
 
@@ -176,14 +177,12 @@ Local assets only — no external fonts, CSS, scripts, pixels or badge services.
 SVG for rules, icons and buttons (≤ 12 KB each); JPEG for real screenshots
 (quality 82–86, ≤ 250 KB); PNG for marks and social previews (≤ 1 MB). A README
 carries at most ~6 images and ≤ 1.5 MB total, with intrinsic `width`/`height`.
-No GIFs, embeds, animations or duplicates. Reuse repository-local files; never
-hotlink raw files from other repos.
+No GIFs, embeds or animations; reuse local files, never hotlink other repos.
 
 ## 13. Quality criteria
 
-Publish only when all hold: copy is factual and limits are visible; every URL
-returns 200 and appears once per page; no forbidden patterns; light and dark,
-1440 px and 375 px screenshots show no overflow, clipping or contrast failure;
-alt text and headings are complete; original logos are untouched; G2 paths come
-from `tools/g2.py`; release assets, tags and account security are unchanged;
-README, docs and templates still match this file.
+Publish only when all hold: copy is factual, limits visible; every URL returns
+200 and appears once per page; no forbidden patterns; light and dark, 1440 and
+375 px show no overflow, clipping or contrast failure; alt text and headings
+complete; original logos untouched; G2 paths from `tools/g2.py`; release
+assets, tags and account security unchanged; docs and templates match this file.
