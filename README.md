@@ -17,7 +17,7 @@
       <img src="assets/brand/mosdisplay.png" width="56" height="56" alt="Mosdisplay logo"><br>
       <h3>Mosdisplay</h3>
       <sub>ELECTRONICS ENGINEERING &amp; REPAIR</sub>
-      <p>Apple hardware diagnostics, repair and service operations.</p>
+      <p>Apple hardware diagnostics, repair and service.</p>
       <a href="https://mosdisplay.ru/">mosdisplay.ru</a>
     </td>
     <td width="50%" align="center" valign="top">
@@ -45,7 +45,7 @@
     <td width="88" valign="top"><img src="assets/projects/sigma-shot.png" width="72" height="72" alt="Sigma Shot icon"></td>
     <td valign="top">
       <h3>Sigma Shot</h3>
-      <p>macOS screenshot and annotation tool. Select a region or a full page, mark it up, then copy or save — all locally. macOS 14+, Apple Silicon.</p>
+      <p>macOS screenshot and annotation tool. Select a region or a full page, mark it up, then copy or save — captures stay local unless you run an image search. macOS 14+, Apple Silicon.</p>
       <p><a href="https://github.com/sigmaflux-dev/sigma-shot"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest">Latest release ↓</a></p>
     </td>
   </tr>
