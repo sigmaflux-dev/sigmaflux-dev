@@ -10,24 +10,11 @@
 
 ## 01 · Companies
 
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/brand/mosdisplay.png" width="56" height="56" alt="Mosdisplay logo"><br>
-      <h3>Mosdisplay</h3>
-      <sub>ELECTRONICS ENGINEERING<br>&amp; REPAIR</sub><br>
-      <a href="https://mosdisplay.ru/">mosdisplay.ru</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/brand/sigma-flux.png" width="56" height="56" alt="Sigma Flux logo"><br>
-      <h3>Sigma Flux</h3>
-      <sub>SOLDERING MATERIALS<br>&amp; INDUSTRIAL CHEMISTRY</sub><br>
-      <a href="https://sigmaflux.ru/">sigmaflux.ru</a>
-    </td>
-  </tr>
-</table>
-</div>
+| Mosdisplay | Sigma Flux |
+| :---: | :---: |
+| <img src="assets/brand/mosdisplay.png" width="56" height="56" alt="Mosdisplay logo"> | <img src="assets/brand/sigma-flux.png" width="56" height="56" alt="Sigma Flux logo"> |
+| <sub>ELECTRONICS ENGINEERING &amp; REPAIR</sub> | <sub>SOLDERING MATERIALS &amp; INDUSTRIAL CHEMISTRY</sub> |
+| [mosdisplay.ru](https://mosdisplay.ru/) | [sigmaflux.ru](https://sigmaflux.ru/) |
 
 ## 02 · Areas of focus
 
