@@ -6,17 +6,17 @@ and known limits visible even when other sections are removed.
 -->
 <p align="right"><b>English</b> · <a href="README.md">Русский</a></p>
 
-<table>
-  <tr>
-    <td width="104" valign="top"><img src="icon.png" width="96" height="96" alt="{{Product}} icon"></td>
-    <td valign="top">
-      <h1>{{Product}}</h1>
-      <p><strong>{{One sentence: what it is and who it is for}}.</strong> {{Second sentence: the concrete benefit.}}</p>
-      <p><a href="{{https://github.com/ORG/REPO/releases/latest}}"><img src="assets/download-button-en.svg" width="{{width}}" height="56" alt="Download {{Product}} for {{platform}}"></a><br>
-      <sub>{{version}} · {{OS and version}} · {{processor}}</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="icon.png" width="88" height="88" alt="{{Product}} icon"></p>
+
+<h1 align="center">{{Product}}</h1>
+
+<p align="center"><strong>{{One sentence: what it is and who it is for}}.</strong><br>
+{{Second sentence: the concrete benefit}}.<br>
+{{Third sentence: how it works or what to know upfront}}.</p>
+
+<p align="center"><a href="{{https://github.com/ORG/REPO/releases/latest}}"><img src="assets/download-button-en.svg" width="272" height="56" alt="Download {{Product}} for {{platform}}"></a></p>
+
+<p align="center"><sub>{{version}} · {{OS and version}} · {{processor}}</sub></p>
 
 ## At a glance
 

@@ -3,21 +3,21 @@
 Правила: ../GITHUB_DESIGN_SYSTEM.md. Английское зеркало: PRODUCT_README_TEMPLATE.en.md.
 Замените {{…}} фактами; непроверенное не пишите. Если раздела нет — удалите его,
 но требования, первый запуск, приватность и ограничения оставляйте видимыми.
-Одна основная кнопка на страницу: SVG-кнопка из assets/ ведёт на releases/latest.
+Одна основная кнопка на страницу: SVG-кнопка из assets/ ведёт на releases/latest; шапка по центру, как в README Sigma Shot.
 -->
 <p align="right"><a href="README.en.md">English</a> · <b>Русский</b></p>
 
-<table>
-  <tr>
-    <td width="104" valign="top"><img src="icon.png" width="96" height="96" alt="Иконка {{Название}}"></td>
-    <td valign="top">
-      <h1>{{Название}}</h1>
-      <p><strong>{{Одна фраза: что это и для кого}}.</strong> {{Второе предложение: что получает человек и без чего обходится.}}</p>
-      <p><a href="{{https://github.com/ORG/REPO/releases/latest}}"><img src="assets/download-button.svg" width="{{ширина}}" height="56" alt="Скачать {{Название}} для {{платформа}}"></a><br>
-      <sub>{{версия}} · {{ОС и версия}} · {{процессор}}</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="icon.png" width="88" height="88" alt="Иконка {{Название}}"></p>
+
+<h1 align="center">{{Название}}</h1>
+
+<p align="center"><strong>{{Одна фраза: что это и для кого}}.</strong><br>
+{{Второе предложение: что получает человек и без чего обходится}}.<br>
+{{Третье предложение: как это работает или что важно знать сразу}}.</p>
+
+<p align="center"><a href="{{https://github.com/ORG/REPO/releases/latest}}"><img src="assets/download-button.svg" width="267" height="56" alt="Скачать {{Название}} для {{платформа}}"></a></p>
+
+<p align="center"><sub>{{версия}} · {{ОС и версия}} · {{процессор}}</sub></p>
 
 ## Коротко
 
