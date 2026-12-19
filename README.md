@@ -59,9 +59,12 @@
 
 ### Mosdisplay
 
-**Read** — [Mosdisplay Blog](https://mosdisplay.online/) · [Telegram @mosdisplay_online](https://t.me/mosdisplay_online) · [Podcast](https://mosdisplay.mave.digital/)  
-**Watch** — [YouTube @mosdisplay](https://www.youtube.com/@mosdisplay) · [YouTube LIVE @mosdisplay_live](https://www.youtube.com/@mosdisplay_live) · [TikTok @mosdisplay](https://www.tiktok.com/@mosdisplay)  
-**Telegram** — [@mosdisplay_channel](https://t.me/mosdisplay_channel) · [@mosdisplay_pro](https://t.me/mosdisplay_pro) · [@displaystock community](https://t.me/displaystock)  
+**Read** — [Mosdisplay Blog](https://mosdisplay.online/) · [Telegram @mosdisplay_online](https://t.me/mosdisplay_online) · [Podcast](https://mosdisplay.mave.digital/)
+
+**Watch** — [YouTube @mosdisplay](https://www.youtube.com/@mosdisplay) · [YouTube LIVE @mosdisplay_live](https://www.youtube.com/@mosdisplay_live) · [TikTok @mosdisplay](https://www.tiktok.com/@mosdisplay)
+
+**Telegram** — [@mosdisplay_channel](https://t.me/mosdisplay_channel) · [@mosdisplay_pro](https://t.me/mosdisplay_pro) · [@displaystock community](https://t.me/displaystock)
+
 **Follow** — [Instagram @mosdisplay](https://instagram.com/mosdisplay) · [VK /mosdisplay](https://vk.com/mosdisplay) · [Dzen](https://dzen.ru/mosdisplay)
 
 ### Sigma Flux
