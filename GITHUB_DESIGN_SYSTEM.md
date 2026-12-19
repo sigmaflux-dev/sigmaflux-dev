@@ -59,24 +59,34 @@ grouped bullets, install/requirements, link to the README. Facts first.
 
 ## 4. Typography
 
-Body, headings and links use native GitHub Markdown typography; theme switching
-is automatic. Do not emulate fonts with HTML, set `style`, or turn paragraphs
-into images. H1 is reserved for the name or product. H2 carries the number and
-name (`## 04 · Media & communities`). H3 groups items inside a section. Headings
-use sentence case except proper names. Use `<sub>` in capitals only for role
-lines, metadata and captions (`FOUNDER · ENGINEERING · TECHNOLOGY`).
+Type system: **Inter** (SIL OFL) for every graphic we author — SVG buttons,
+social previews and raster layouts. One family; weight, size and tracking carry
+the hierarchy, with no second decorative face. SVG labels are outlined paths so
+rendering never depends on installed fonts; HTML builds load the variable font
+(100–900). The system serif is not part of this identity.
 
-Graphic text (SVG buttons, social previews) uses Inter (OFL) — outlined paths in
-SVG so rendering never depends on installed fonts; raster graphics may use
-Inter plus a system serif for display contrast. Never put essential text below
-12 px in graphics. Links are descriptive (`Latest release`, `@sigmaflux`), never
-"click here"; arrows `→` and `↓` are allowed next to a label.
+Scale at 1× (1280×640 social preview): display 92–98 px / weight 680 / tracking
+−0.035 to −0.04 em; brand mark 32–34 px / 650 / −0.02 em; lead 25 px / 450 with
+bold names at 650; body and tagline 20–28 px / 430–580; uppercase eyebrow and
+meta 15–16 px / 600–650 / +0.12–0.17 em. Button label 19 px / 620 on a 56 px
+button. No essential text below 12 px in graphics. Tabular figures only for
+numeric columns.
+
+Markdown body, headings and links use GitHub's native type stack: GitHub strips
+custom fonts and `style`, and replacing prose with images breaks theme
+switching, search, translation and screen readers. Keep text in Markdown; do
+not emulate fonts with `<font>`, `style` or paragraph images. H1 is the name or
+product; H2 carries the index (`## 04 · Media & communities`); H3 groups items
+inside a section. Headings use sentence case except proper names. `<sub>` in
+capitals is only for role lines, metadata and captions (`FOUNDER · ENGINEERING
+· TECHNOLOGY`). Link text is descriptive (`Latest release`, `@sigmaflux`),
+never "click here"; arrows `→` and `↓` may follow a label.
 
 ## 5. Color system
 
-README text uses GitHub's native palette in both themes. Static images pick from
-these tokens and must hold their own contrast in light and dark. Accent is a
-delicate glaze: at most ~10% of any composition.
+README text uses GitHub's native palette. Static images pick from these tokens
+and hold their own contrast in both themes. Accent is a glaze: at most ~10% of
+a composition.
 
 | Token | Light | Dark |
 | --- | --- | --- |
@@ -99,19 +109,19 @@ never place `#2563EB` as text; never place `#57606A` on dark.
 ## 6. G2 geometry
 
 Self-made rounded shapes use curvature-continuous (G2) corners built from a
-superellipse (the geometry of CSS `corner-shape: squircle`), never plain circular
-arcs. Exponent `n = 4.0`. Each corner is two mirrored cubic Bézier halves meeting on the
-45° diagonal: control points at the edge are collinear with the edge (zero
+superellipse (the geometry of CSS `corner-shape: squircle`), never circular arcs.
+Exponent `n = 4.0`. Each corner is two mirrored cubic Bézier halves meeting on
+the 45° diagonal: control points at the edge are collinear with the edge (zero
 curvature at the join) and the first handle is solved so curvature at the
 diagonal equals the superellipse curvature; mirror symmetry matches the second
-half. Generate paths with `python3 tools/g2.py W H R N` — do not hand-tune.
+half. Generate paths with `python3 tools/g2.py W H R N` — never hand-tune.
 
 Radius scale follows the brand sites: `4 8 12 16 20` px. Use `12` for 56 px
-buttons and `16–20` for plates; radius never exceeds half of the shorter side.
-Optical corrections: center icons
-by visual mass, not bounding box; let arrowheads overhang their cap line; pad
-logos by 2 px inside plates. Never round, recolor or add effects to official
-logos — only use G2 on our own shapes. Do not use a G2 shape below 20 px tall.
+buttons and `16–20` for plates; radius never exceeds half the shorter side.
+Optical corrections: center icons by visual mass, not bounding box; let
+arrowheads overhang their cap line; pad logos by 2 px inside plates. Never
+round, recolor or add effects to official logos — G2 is only for our own shapes.
+No G2 shape below 20 px tall.
 
 ## 7. Spacing and layout
 
@@ -126,34 +136,30 @@ a long stack of lists.
 ## 8. Iconography and imagery
 
 Original assets only: Mosdisplay mark (`assets/brand/mosdisplay.png`), Sigma Flux
-mark (`assets/brand/sigma-flux.png`), Sigma Shot icon (`icon.png`), each 512 px
-or less and untouched in color and shape. Minimum display 32 px, recommended
-56–96 px. Simple Icons (CC0) monochrome glyphs are allowed in neutral `#6E7781`
-at 16 px if a list truly needs them, never as colored badge rows. No emoji as
-icons or headings. Screenshots are real captures of the shipped product, full
-frames, no montage, no fabricated UI, no retouching that hides limits; caption
-under the image with `<sub>` explaining what is visible.
+mark (`assets/brand/sigma-flux.png`), Sigma Shot icon (`icon.png`), untouched in
+color and shape. Minimum display 32 px, recommended 56–96 px. Simple Icons (CC0)
+monochrome glyphs are allowed in neutral `#6E7781` at 16 px only if a list truly
+needs them, never colored. No emoji as icons or headings. Screenshots are real
+captures of the shipped product, full frames, no montage, no fabricated UI, no
+retouching that hides limits; caption below with `<sub>` saying what is shown.
 
 ## 9. Buttons and links
 
 One primary action per product page: the G2 download button
-(`assets/download-button.svg` 267×56, `-en.svg` 272×56; action fill `#2563EB`,
-white outlined Inter label, 18 px download glyph) linking to `releases/latest`.
-Its alt text states the action and platform (`Скачать Sigma Shot для macOS`). Do not scale
-above 1×. All secondary actions are plain text links. A button never replaces a
-text path to the same destination in install steps; the steps can refer to the
-button above.
+(`assets/download-button.svg` 267×56, `-en.svg` 272×56; fill `#2563EB`, white
+outlined Inter label, 18 px glyph) linking to `releases/latest`; alt text names
+the action and platform (`Скачать Sigma Shot для macOS`). Never scale above 1×.
+Secondary actions are plain text links. Install steps keep their own text link.
 
 ## 10. Social preview, logos and releases
 
 Social preview: `1280×640` PNG/JPEG under 1 MB; light paper or ink board, 64 px
-safe margins (no text inside 40 px edge), title, real icon, one-line promise,
-consistent tokens. Upload it manually in repository settings; GitHub has no
-public API for social preview images. Logos and avatars: only official files or
-the owner's own graphics; never restyle a brand mark. Release notes: one-line
-outcome, grouped facts, install/Gatekeeper and requirements; keep under ~300
-words and link to the README for the full manual. Editing notes never touches
-the tag, binaries, version or source.
+safe margins, title, real icon, one-line promise, Inter only, same tokens.
+Upload it manually in repository settings; GitHub has no public API for it.
+Logos and avatars: only official files or the owner's own graphics; never
+restyle a brand mark. Release notes: one-line outcome, grouped facts, install /
+Gatekeeper and requirements, under ~300 words, link to the README. Notes edits
+never touch the tag, binaries, version or source.
 
 ## 11. Light, dark and accessibility
 
@@ -168,11 +174,11 @@ native focus.
 ## 12. Performance limits
 
 Local assets only — no external fonts, CSS, scripts, pixels or badge services.
-SVG for rules, icons and buttons (≤ 12 KB each, ~9 KB for a text button); JPEG
-for real screenshots (quality 82–86, ≤ 250 KB each); PNG for marks and social
-previews (≤ 1 MB). A README carries at most ~6 images and ≤ 1.5 MB total, with
-intrinsic `width`/`height`. No GIFs, video embeds, animations or duplicated
-assets. Reuse repository-local files; never hotlink raw files from other repos.
+SVG for rules, icons and buttons (≤ 12 KB each); JPEG for real screenshots
+(quality 82–86, ≤ 250 KB); PNG for marks and social previews (≤ 1 MB). A README
+carries at most ~6 images and ≤ 1.5 MB total, with intrinsic `width`/`height`.
+No GIFs, embeds, animations or duplicates. Reuse repository-local files; never
+hotlink raw files from other repos.
 
 ## 13. Quality criteria
 

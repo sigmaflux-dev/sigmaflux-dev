@@ -41,6 +41,8 @@ A new product README starts from [templates/PRODUCT_README_TEMPLATE.md](template
 - `assets/trace-rule.svg` — signature divider; `assets/brand/*` — original
   Mosdisplay and Sigma Flux marks; `assets/projects/sigma-shot.png` — project icon.
 - `tools/g2.py` — G2 path generator (`--selftest`, `W H R [N]`), exponent 4.0.
+- Graphics type: Inter (SIL OFL, https://rsms.me/inter/) only; button labels are
+  outlined paths, social previews are `1280×640` PNG rendered from Inter.
 - `templates/PRODUCT_README_TEMPLATE.md` — product README skeleton.
 - `sigma-shot` repo: `README.md` (RU), `README.en.md` (EN), `assets/download-button*.svg`,
   `assets/social-preview.png`, `icon.png`, `screenshots/editor.jpg`, `screenshots/colors.jpg`.
