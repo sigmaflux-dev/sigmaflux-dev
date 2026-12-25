@@ -44,9 +44,10 @@
   <tr>
     <td width="88" valign="top"><img src="assets/projects/sigma-shot.png" width="72" height="72" alt="Sigma Shot icon"></td>
     <td valign="top">
-      <h3>Sigma Shot</h3>
-      <p>macOS screenshot and annotation tool. Select a region or a full page, mark it up, then copy or save — captures stay local unless you run an image search. macOS 14+, Apple Silicon.</p>
-      <p><a href="https://github.com/sigmaflux-dev/sigma-shot"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/latest">Latest release ↓</a></p>
+      <h3>Sigma-Shot</h3>
+      <p>Free screenshot tool and editor for Windows and macOS. Capture a region, the whole screen or a long scrolling page, add arrows, text and a marker, then copy or save PNG — captures stay local unless you run an image search. Windows 10/11 x64 and macOS 14+ (Apple Silicon).</p>
+      <p><a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.3.1/SigmaShot-0.3.1-x64-setup.exe"><strong>Download for Windows (exe) ↓</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sigmaflux-dev/sigma-shot/releases/download/v0.2.1/SigmaShot-0.2.1-macos-arm64.zip"><strong>Download for macOS (zip) ↓</strong></a></p>
+      <p><a href="https://github.com/sigmaflux-dev/sigma-shot"><strong>Repository →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sigmaflux-dev/sigma-shot/releases">All releases</a></p>
     </td>
   </tr>
 </table>
